@@ -11,7 +11,7 @@
 
 <p align="center">
   <strong>This is the open-source version of <a href="https://justae.homolapis.ai/">JustAE</a>.</strong><br/>
-  The commercial JustAE adds <strong>ComfyUI</strong> and <strong>ComfyCloud</strong> integration (model-agnostic, minimal workflow), and <strong>DaVinci Resolve</strong> ports are in development.
+  The commercial JustAE adds <strong>ComfyUI</strong> and <strong>ComfyCloud</strong> integration (model-agnostic, minimal workflow).
 </p>
 
 <p align="center">
